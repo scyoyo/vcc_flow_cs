@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.env
+.venv
+venv/
+ENV/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Data & checkpoints (large files)
+*.h5ad
+*.h5
+ckpt.pt
+*.pt
+
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Logs
+*.log
